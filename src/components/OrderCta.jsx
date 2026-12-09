@@ -13,7 +13,7 @@ export default function OrderCta() {
         <p className="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
           Your next favorite sweet treat is just one message away.
         </p>
-        <div className="pt-gutter-sm flex flex-col items-center gap-gutter-md">
+        <div className="pt-gutter-sm flex flex-wrap items-center justify-center gap-gutter-md">
           <a
             href={INSTAGRAM_URL}
             target="_blank"
@@ -23,21 +23,18 @@ export default function OrderCta() {
             <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
               shopping_cart
             </span>
-            <span>Order via Instagram</span>
+            <span>Order via @cremedeflan</span>
           </a>
-          <span className="font-body text-body-md text-light-on-surface-variant">
-            Instagram: @cremedeflan
-          </span>
           <a
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors tabular-nums"
+            className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-all duration-150 ease-out hover:bg-light-surface-container hover:-translate-y-0.5 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary tabular-nums"
           >
-            <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+            <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
               chat
             </span>
-            <span>Atau pesan via WhatsApp: {WHATSAPP_DISPLAY}</span>
+            <span>Chat on WhatsApp ({WHATSAPP_DISPLAY})</span>
           </a>
         </div>
       </div>

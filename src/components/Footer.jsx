@@ -63,28 +63,30 @@ export default function Footer() {
             <p className="font-body text-body-md text-light-on-surface-variant">
               Pesan langsung melalui DM Instagram kami untuk menikmati Crème de Flan hari ini.
             </p>
-            <a
-              href={INSTAGRAM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-all duration-150 hover:bg-dark-chocolate hover:-translate-y-0.5 active:scale-95 shadow-sm"
-            >
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                shopping_cart
-              </span>
-              <span>@cremedeflan</span>
-            </a>
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface hover:text-light-primary transition-colors tabular-nums"
-            >
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                chat
-              </span>
-              <span>WhatsApp: {WHATSAPP_DISPLAY}</span>
-            </a>
+            <div className="flex flex-wrap items-center gap-gutter-sm">
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-all duration-150 hover:bg-dark-chocolate hover:-translate-y-0.5 active:scale-95 shadow-sm"
+              >
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  shopping_cart
+                </span>
+                <span>@cremedeflan</span>
+              </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-all duration-150 hover:bg-light-surface-container hover:-translate-y-0.5 active:scale-95 shadow-sm tabular-nums"
+              >
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  chat
+                </span>
+                <span>{WHATSAPP_DISPLAY}</span>
+              </a>
+            </div>
           </div>
         </div>
 
