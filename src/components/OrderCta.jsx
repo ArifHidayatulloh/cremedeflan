@@ -1,4 +1,4 @@
-import { INSTAGRAM_URL } from '../constants';
+import { INSTAGRAM_URL, WHATSAPP_URL, WHATSAPP_DISPLAY } from '../constants';
 
 export default function OrderCta() {
   return (
@@ -28,6 +28,17 @@ export default function OrderCta() {
           <span className="font-body text-body-md text-light-on-surface-variant">
             Instagram: @cremedeflan
           </span>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors tabular-nums"
+          >
+            <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+              chat
+            </span>
+            <span>Atau pesan via WhatsApp: {WHATSAPP_DISPLAY}</span>
+          </a>
         </div>
       </div>
     </section>
